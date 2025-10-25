@@ -1,0 +1,9 @@
+<header class="topbar">
+	<a class="create-btn" routerLink="/create">Crear</a>
+</header>
+
+<section class="masonry">
+	<ng-container *ngFor="let p of posts">
+		<app-card-component [post]="p"></app-card-component>
+	</ng-container>
+</section>

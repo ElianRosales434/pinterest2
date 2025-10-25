@@ -1,0 +1,31 @@
+/* Left full-height minimal icon sidebar (matches provided design) */
+.icon-bar{
+  position:fixed;
+  left:8px;
+  top:50%;
+  transform:translateY(-50%);
+  width:56px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:90;
+  background: transparent; /* keep page background visible */
+}
+
+.icon-bar .icons{display:flex;flex-direction:column;gap:26px;align-items:center}
+.icon-bar .item{position:relative;width:100%;display:flex;justify-content:center}
+.icon-bar .ic{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;color:#111827;flex:0 0 44px}
+/* Force all SVG icons to the same rendered size */
+.icon-bar .ic svg{width:22px !important;height:22px !important;display:block}
+.icon-bar .avatar-img{width:44px;height:44px;border-radius:999px;object-fit:cover;display:block;filter:grayscale(1) sepia(1) hue-rotate(250deg) saturate(700%) brightness(0.9)}
+
+/* small red badge for notifications */
+.icon-bar .badge{position:absolute;right:4px;top:2px;background:#ef4444;color:#fff;border-radius:999px;padding:2px 6px;font-size:10px;font-weight:700}
+
+/* Use currentColor for SVG paths so icons follow text color */
+.icon-bar svg path{fill:currentColor !important}
+
+/* hide on tiny screens */
+@media(max-width:520px){
+  .icon-bar{display:none}
+}

@@ -1,0 +1,41 @@
+.form {
+	max-width: 720px;
+	margin: 18px auto;
+	padding: 16px;
+	background: #ffffff;
+	border-radius: 10px;
+	box-shadow: 0 8px 24px rgba(12,24,40,0.06);
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+label {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	font-size: 0.95rem;
+	color: #0f172a;
+}
+
+input[type="text"], input, textarea {
+	padding: 10px 12px;
+	border-radius: 8px;
+	border: 1px solid #e6eef8;
+	background: #fbfdff;
+}
+
+.actions {
+	display: flex;
+	gap: 10px;
+}
+
+button {
+	padding: 8px 12px;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+}
+
+button[type="submit"] { background: #0ea5e9; color: #fff; }
+button[type="button"] { background: #eef2ff; color: #111827; }

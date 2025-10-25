@@ -1,0 +1,45 @@
+.topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 14px 8px;
+}
+
+.topbar h1 {
+	margin: 0;
+	font-size: 1.25rem;
+	color: #0f172a;
+}
+
+.create-btn {
+	background: linear-gradient(90deg,#2563eb,#7c3aed);
+	color: #fff;
+	padding: 8px 12px;
+	border-radius: 8px;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.masonry {
+	column-gap: 16px;
+	padding: 12px 8px;
+	/* a simple CSS columns-based masonry */
+	column-count: 3;
+}
+
+/* ensure cards inside columns break nicely */
+.masonry .card {
+	display: inline-block;
+	width: 100%;
+	margin: 0 0 16px;
+	break-inside: avoid;
+}
+
+@media (max-width: 1100px) {
+	.masonry { column-count: 2; }
+}
+
+@media (max-width: 640px) {
+	.masonry { column-count: 1; }
+}

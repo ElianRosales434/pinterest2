@@ -1,0 +1,22 @@
+<form (ngSubmit)="submit()" class="form" #f="ngForm">
+	<h2>Nuevo post</h2>
+	<label>
+		Título
+		<input name="title" [(ngModel)]="title" required />
+	</label>
+
+	<label>
+		Imagen URL
+		<input name="imageUrl" [(ngModel)]="imageUrl" required />
+	</label>
+
+	<label>
+		Descripción
+		<textarea name="description" [(ngModel)]="description"></textarea>
+	</label>
+
+	<div class="actions">
+		<button type="submit" [disabled]="!title || !imageUrl">Crear</button>
+		<button type="button" (click)="cancel()">Volver</button>
+	</div>
+</form>
